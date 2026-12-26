@@ -2,8 +2,9 @@
 
 This page is for a *different kind* of agent than `AGENTS.md` covers: one
 that lives on a server, has no USB access, no direct line to the Kindle —
-but can still act as your **reading librarian**. You ask for a book or an
-article; it converts, delivers over the network, and tells you where to tap.
+but can still act as your **reading librarian**. You ask for a book, an
+article, or a document you want to read away from your desk (a plan or
+brief the agent wrote, say); it converts, delivers over the network, and tells you where to tap.
 
 Blend note: Part 1 is for the human owner. Parts 2–4 are for the agent
 (hand them the whole file; it's self-contained). Everything marked
@@ -115,6 +116,14 @@ fbgrab /mnt/us/shot.png                              # screenshot the screen
 
 ## Part 3 — The librarian workflow (verified end-to-end 2026-12-26)
 
+**Documents are books too.** A plan, brief or spec the agent produced is
+delivered exactly like a book: convert (Markdown → EPUB with `pandoc` or
+calibre), name it `Title - YYYY-MM-DD.epub` so it sorts and is
+recognisable, and put it in `documents/books/` alongside everything else.
+Things that read badly on a 6-inch e-ink screen (wide tables, long code
+blocks) should be reflowed into prose or lists first. Offer, don't push:
+the human decides what goes on the reader.
+
 **Formats, in order of preference:**
 1. **EPUB** — KOReader's native format, everything works
 2. **PDF, DjVu, CBZ/CBR (comics), FB2** — first-class
@@ -153,6 +162,11 @@ ssh root@<kindle-ip> 'sha256sum "/mnt/us/documents/books/Title - Author.epub"'
 > probably in airplane mode — tell me and I'll flip it. If I ever give
 > you a wrong address, don't scan my network — ask me to check the
 > router.
+>
+> **What counts as reading material:** books and articles, and also
+> documents you produce for me (plans, briefs, specs) when I ask. You may
+> offer to put a long document there if it suits a quiet read, but never
+> send one unasked. They go in the same folder as books.
 >
 > **When I ask you to put something on my reader:**
 > 1. Convert to EPUB if it isn't one (calibre `ebook-convert`). EPUB/PDF/CBZ

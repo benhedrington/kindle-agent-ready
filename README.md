@@ -8,6 +8,10 @@ the agent), and afterwards the agent is your reading librarian: you say
 verifies it, and tells you where to tap. No cable, no cloud, no Amazon
 account.
 
+It isn't only for books. Anything your agent writes that deserves a quiet
+read can land on the reader next to them: a plan, a research brief, a spec,
+a long article. Review it on e-ink, away from the screen you work on.
+
 Getting there takes a jailbreak, KOReader, and wireless SSH for your agent.
 This repo is the verified, step-by-step procedure for that, written to be
 **executed by a human working with an AI coding agent** (OpenCode, Claude
