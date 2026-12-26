@@ -1,0 +1,12 @@
+# Big binaries: never commit firmware images or jailbreak zips.
+# Release version should ship a downloader script with pinned checksums instead.
+files/*.bin
+files/*.zip
+files/*.xz
+
+# Per-installation values: the filled-in copy of the device template stays local.
+local/device.local.md
+
+# Editor / OS noise
+.DS_Store
+*.swp

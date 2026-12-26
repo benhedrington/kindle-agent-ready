@@ -1,0 +1,9 @@
+# local-filename<TAB>source URL. Hashes live in CHECKSUMS.sha256 (same dir).
+update_kindle_5.4.4.bin	https://s3.amazonaws.com/G7G_FirmwareUpdates_WebDownloads/update_kindle_5.4.4.bin
+update_kindle_5.6.1.1.bin	https://s3.amazonaws.com/G7G_FirmwareUpdates_WebDownloads/update_kindle_5.6.1.1.bin
+kindle-5.4-jailbreak.zip	https://kindlemodding.org/jailbreaking/Legacy/K5-Jailbreak/kindle-5.4-jailbreak.zip
+Update_hotfix_universal.bin	https://github.com/KindleModding/Hotfix/releases/latest/download/Update_hotfix_universal.bin
+KUAL-v2.7.37.tar.xz	https://storage.gra.cloud.ovh.net/v1/AUTH_2ac4bfee353948ec8ea7fd1710574097/mr-public/KUAL/KUAL-v2.7.37-gfcb45b5-20250419.tar.xz
+kual-mrinstaller-1.7.N-r19303.zip	https://kindlemodding.org/jailbreaking/Legacy/post-jailbreak/installing-kual-mrpi/kual-mrinstaller-1.7.N-r19303.zip
+kindle-usbnet-0.22.N.tar.xz	https://storage.gra.cloud.ovh.net/v1/AUTH_2ac4bfee353948ec8ea7fd1710574097/mr-public/Touch/kindle-usbnet-0.22.N-r18981.tar.xz
+koreader-kindle-v2026.07.1.zip	https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-kindle-v2026.07.1.zip
