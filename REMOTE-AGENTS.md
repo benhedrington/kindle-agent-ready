@@ -124,6 +124,16 @@ Things that read badly on a 6-inch e-ink screen (wide tables, long code
 blocks) should be reflowed into prose or lists first. Offer, don't push:
 the human decides what goes on the reader.
 
+**Sleep-screen art.** Images for the reader's sleep screen go in
+`documents/screensaver/`, a sibling of `documents/books/` (created during
+verification, same SSH delivery). Format: grayscale PNG at the panel's size
+(PW1: 758x1024); the spec and pipeline are in
+`devices/pw1/screensavers/README.md`, with a few starter images. Numbered
+prefixes (`01-`, `02-`) give a predictable order. Putting files there is the
+agent's job; *selecting* them as the sleep screen is a KOReader setting the
+human chooses on the device. Offer it to new users, but only deliver art on
+request.
+
 **Formats, in order of preference:**
 1. **EPUB** — KOReader's native format, everything works
 2. **PDF, DjVu, CBZ/CBR (comics), FB2** — first-class
@@ -180,6 +190,7 @@ ssh root@<kindle-ip> 'sha256sum "/mnt/us/documents/books/Title - Author.epub"'
 >   battLevel`); mention it if under 20%.
 > - Never reboot the device without asking — I may be mid-book.
 > - Never modify or delete anything outside `/mnt/us/documents/books/`
+>   (or `/mnt/us/documents/screensaver/`, for sleep-screen art I ask for)
 >   unless I explicitly ask.
 > - If I ask what's on my reader, list that directory.
 
@@ -191,5 +202,6 @@ ssh root@<kindle-ip> 'sha256sum "/mnt/us/documents/books/Title - Author.epub"'
    `/etc/sysconfig/iptables` unless the human asks for firewall changes.
 3. Unreachable ≠ broken. Airplane mode is a battery feature; sleep is
    normal. One retry, then report to the human.
-4. Books go in `documents/books/`. Nothing else goes on the userstore
-   without asking.
+4. Books and documents go in `documents/books/`; sleep-screen art goes in
+   `documents/screensaver/`. Nothing else goes on the userstore without
+   asking.
