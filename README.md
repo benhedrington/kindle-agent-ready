@@ -18,7 +18,7 @@ Code, or anything that gives an LLM shell access and USB visibility).
 | Device | Status | Where |
 |---|---|---|
 | Kindle Paperwhite 1 (EY21), firmware 5.6.1.1 | **Verified end-to-end on real hardware, December 2026** (OpenCode + GLM-5.3, then a server-side agent as librarian) | [`devices/pw1/`](devices/pw1/) |
-| Other legacy Kindles | Untested. The agent-access and librarian parts (`REMOTE-AGENTS.md`) are mostly device-independent; the jailbreak route is not. Contributions welcome: add `devices/<model>/`. | |
+| Other legacy Kindles | Untested. The agent-access and librarian parts (`REMOTE-AGENTS.md`) are mostly device-independent; the jailbreak route is not. Contributions welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). | |
 
 Everything below describes the PW1 route, which is the one that has been
 run on real hardware.
@@ -100,6 +100,7 @@ later) SSH.
 | Path | For | What |
 |---|---|---|
 | `README.md` | you | this file |
+| `CONTRIBUTING.md` | you | how to report a run, an error, or a new device |
 | `tools/download-files.sh` | your agent | downloads every pinned file into `files/` (gitignored) and verifies each SHA-256; fails loudly on any mismatch. Run it first: `tools/download-files.sh pw1` |
 | `devices/pw1/downloads.tsv` | your agent | source URL for each pinned file |
 | `AGENTS.md` | your agent | its entry point: rules, working method, stop conditions |
